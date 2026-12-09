@@ -1,5 +1,6 @@
 // Public responder link and prefill field IDs only. No credentials.
 window.GUIDE_FEEDBACK_CONFIG = {
+  "quickFeedbackEndpoint": "https://script.google.com/macros/s/AKfycbxEi8rrvhWb6IjIntlWbOVRg0C8LUk_EdrljhLDguFoPgxLBaLR26-iXgsM-pJpaYew/exec",
   "goatcounterCode": "adhdontario",
   "feedbackHost": "adhdontario.github.io",
   "feedbackSite": "ADHD",
