@@ -1,0 +1,62 @@
+/* Botanical Sage — ADHD Family Guide, visual-only R3 refinement.
+   Loaded last; shared across every page. Existing semantic category colours,
+   logos, layouts, scripts, print styles and storage are intentionally retained. */
+@media screen and (forced-colors: none) {
+  :root {
+    --bs-forest:#244c37; --bs-sage:#86a789;
+    --bs-page:#f5f5ef; --bs-card:#fff; --bs-text:#26362d;
+    --bs-secondary:#506356; --bs-line:#607562; --bs-soft:#dfe9dc;
+    --bs-action:#386641; --bs-action-text:#fff; --bs-link:#386641;
+    --bs-focus:#005fcc;
+    --paper:var(--bs-page)!important; --bg:var(--bs-page)!important;
+    --card:var(--bs-card)!important; --ink:var(--bs-text)!important;
+    --ink-2:var(--bs-secondary)!important; --muted:var(--bs-secondary)!important;
+    --line:var(--bs-line)!important; --line-2:var(--bs-line)!important;
+    --soft:var(--bs-soft)!important; --hov:var(--bs-soft)!important;
+    --chip:var(--bs-soft)!important; --btn:var(--bs-action)!important;
+    --btn-ink:var(--bs-action-text)!important; --link:var(--bs-link)!important;
+    --accent:var(--bs-action)!important; --accent-dark:var(--bs-link)!important;
+    --hero:var(--bs-forest)!important; --header:var(--bs-forest)!important;
+    --header-ink:#fff!important;
+  }
+  :root[data-theme=dark] {
+    --bs-page:#19231e; --bs-card:#26332b; --bs-text:#e7eee5;
+    --bs-secondary:#b8c8b8; --bs-line:#8ba18e; --bs-soft:#34483b;
+    --bs-action:#a9c6a6; --bs-action-text:#19231e; --bs-link:#a9c6a6;
+    --bs-focus:#f5c56a;
+  }
+  @media (prefers-color-scheme:dark) {
+    :root:not([data-theme=light]) {
+      --bs-page:#19231e; --bs-card:#26332b; --bs-text:#e7eee5;
+      --bs-secondary:#b8c8b8; --bs-line:#8ba18e; --bs-soft:#34483b;
+      --bs-action:#a9c6a6; --bs-action-text:#19231e; --bs-link:#a9c6a6;
+      --bs-focus:#f5c56a;
+    }
+  }
+  html[data-botanical] body { background:var(--bs-page)!important; color:var(--bs-text)!important; }
+  html[data-botanical] body > header { background:var(--bs-forest)!important; color:#fff!important; border-bottom-color:var(--bs-sage); }
+  html[data-botanical] body > header :is(h1,.lead,.credit,.langbox, .brand,.controls label) { color:#fff!important; }
+  html[data-botanical] body > header > .wrap > p { color:#e7eee5!important; }
+  html[data-botanical] body > header .credit { border-color:#a9c6a6!important; }
+  html[data-botanical] body > header .hbtn,
+  html[data-botanical] body > header :is(button,select,.hsel) { background:var(--bs-card)!important; color:var(--bs-text)!important; border-color:var(--bs-line)!important; }
+  html[data-botanical] body > header :is(button,select,.hbtn):hover { background:var(--bs-soft)!important; }
+  html[data-botanical] body > header .hbtn.hero-cta { background:#dfe9dc!important;color:#244c37!important;border-color:#dfe9dc!important; }
+  html[data-botanical] body > header .tmenu a {color:var(--bs-text)!important;}
+  html[data-botanical] :is(a,button,input,select,textarea,summary):focus-visible { outline-color:var(--bs-focus)!important; }
+  html[data-botanical] body > header :focus-visible {outline-color:#ffdc88!important;}
+  html[data-botanical=full] :is(nav,#bar) {background:var(--bs-card)!important;}
+  html[data-botanical=full] :is(.quick,.panel,.tablewrap,.chkprog,.menu,.qgsel,.copybtn, .panel input[type=search], .panel select) {background:var(--bs-card)!important;color:var(--bs-text);}
+  html[data-botanical=full] :is(.qchips button,.agechips button,.sharebtn,.btn,#bar button,nav .tabs a,nav .tabs .morebtn,.seclist a) {background:var(--bs-card)!important;color:var(--bs-text)!important;border-color:var(--bs-line)!important;}
+  html[data-botanical=full] :is(.btn.solid,.agechips button[aria-pressed=true],#bar button[aria-expanded=true],nav .tabs a[aria-current=true],nav .tabs .morebtn[aria-current=true]) {background:var(--bs-action)!important;color:var(--bs-action-text)!important;border-color:var(--bs-action)!important;}
+  html[data-botanical=full] header #fullnote {background:var(--bs-card)!important;color:var(--bs-text)!important;}
+  html[data-botanical=parent] :is(.p234 dialog,.p234 select option) {background:var(--bs-card);color:var(--bs-text);border-color:var(--bs-line);}
+  html[data-botanical=parent] :is(.repair-foundation,.r3-structure) {background:var(--bs-card);border-color:var(--bs-line);}
+  html[data-botanical=aux] :is(.panel,.skip) {background:var(--bs-card)!important;color:var(--bs-text)!important;border-color:var(--bs-line)!important;}
+  html[data-botanical=aux] :is(.muted,footer) {color:var(--bs-secondary)!important;}
+  html[data-botanical=aux] a {color:var(--bs-link)!important;}
+  html[data-botanical=aux] header a {color:#fff!important;}
+  html[data-botanical=aux] :is(button,.action) {background:var(--bs-action)!important;color:var(--bs-action-text)!important;border-color:var(--bs-action)!important;}
+  html[data-botanical=aux] :is(button,.action).secondary {background:var(--bs-card)!important;color:var(--bs-link)!important;border-color:var(--bs-line)!important;}
+  /* Preserve white behind QR codes and organization logos; no image filters. */
+}
